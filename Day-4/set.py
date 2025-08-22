@@ -45,7 +45,7 @@ print(c)
 
 
 # 4. Create a set from a string and print it.
-a = {"Nirdesh", "Nishant", "Anish"}
+a = {"Nirdesh", "Nishant", "Anisha"}
 print(a)
 
 # 5. Remove duplicates from a list using a set.
@@ -56,8 +56,8 @@ print(b)
 # Challenging
 # 1. Given two sets, check if one is a subset of the other.
 a = {1,2,3,4,5}
-b = {4,5,6,7,8}
-print(a.issubset(b))        
+b = {4,5}
+print(b.issubset(a))       
 
 # 2. Write a program to find elements that are in either of two sets but not in both.
 a = {1,2,3,4,5}

@@ -11,7 +11,7 @@ print(a[-1])
     #store your first and last name in different variables and combine them with space in between
 x = "Nirdesh"
 y = "Khanal"
-print(x+ " "+ y)
+print(x+" "+ y)
 
     #print python 10 times (repetation)
 p = "python"

@@ -64,9 +64,13 @@ print(max_value)
 # 2. Invert a dictionary so that its values become keys and keys become values.
 
 my_dict = {"a": 1, "b": 2, "c": 3}
+inverted_dict = {}
 
-inverted_dict = {value: key for key, value in my_dict.items()}
+for key, value in my_dict.items():
+    inverted_dict[value] = key
+
 print(inverted_dict)
+
 
 
 #3. Given a nested dictionary of student details, print the names of students who scored more than 80 in math.
