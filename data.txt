@@ -1,4 +1,1 @@
-Python is fun.
-File handling makes it powerful. 
-Exception handling makes it reliable.
-NirdeshKhanal
+Python is very good !!
