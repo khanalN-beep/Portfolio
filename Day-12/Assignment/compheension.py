@@ -1,7 +1,6 @@
 # List Comprehension Tasks
 # 1. Squares of numbers
 # Generate a list of squares for numbers from 1 to 20.
-
 print([i**2 for i in range(1,20)] )
 
 # 2. Even numbers
@@ -25,6 +24,11 @@ print([i for i in range(1,100) if i % 3  == 0 if i % 5 == 0  ])
 # Convert: nested = [[1, 2], [3, 4], [5, 6]] → [1, 2, 3, 4, 5, 6]
 nested = [[1, 2], [3, 4], [5, 6]]
 print([i for i in nested for i in i]) # for loop to get the i and for loop to get i in i
+
+# i for i in nested : [[1,2],[3,4],[5,6]]
+    #[1,2,3,4,5,6]
+
+
 
 # Set Comprehension Tasks
 # 1. Unique vowels
@@ -99,4 +103,3 @@ print({i:k for i,k in scores.items() if k > 60})
 keys = ['name', 'age', 'city']
 Values = ['John', 25, 'New York']
 print({i:k for i,k in zip(keys, Values)})
-
